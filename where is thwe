@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NKV(11) Security Pte Ltd</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background:#f5f5f5;
+        }
+
+        header{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:60px 20px;
+        }
+
+        h1{
+            color:#D4AF37;
+        }
+
+        .services{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:20px;
+            padding:40px;
+        }
+
+        .card{
+            background:white;
+            width:300px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .gallery{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:15px;
+            padding:40px;
+        }
+
+        .gallery img{
+            width:100%;
+            border-radius:10px;
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>NKV(11) SECURITY PTE LTD</h1>
+    <h3>Your Trusted Solution Provider</h3>
+</header>
+
+<section class="services">
+
+<div class="card">
+<h2>CCTV Systems</h2>
+<p>Professional CCTV installation and maintenance.</p>
+</div>
+
+<div class="card">
+<h2>Access Control</h2>
+<p>Card access, biometric and face recognition systems.</p>
+</div>
+
+<div class="card">
+<h2>Fiber Optics</h2>
+<p>Fiber optic and structured cabling solutions.</p>
+</div>
+
+</section>
+
+<h2 style="text-align:center;color:#D4AF37;">Project Gallery</h2>
+
+<section class="gallery">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">
+<img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31">
+<img src="https://images.unsplash.com/photo-1563986768609-322da13575f3">
+
+</section>
+
+<footer>
+© 2026 NKV(11) Security Pte Ltd
+</footer>
+
+</body>
+</html>
